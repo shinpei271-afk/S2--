@@ -1,0 +1,1 @@
+{"dependencies":{"pg":"^8.13.1"},"description":"風林火山専用 攻略サイト（Neon / Render 対応）","engines":{"node":">=18"},"main":"server.js","name":"huurin-site","private":true,"scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}

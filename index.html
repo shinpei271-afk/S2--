@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>風林火山専用 攻略サイト</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login-view" class="login-bg">
+  <div class="login-card">
+    <div class="login-title">ログイン</div>
+    <div class="login-sub">風林火山専用 攻略サイト</div>
+    <input id="login-username" type="text" placeholder="ユーザー名" autocomplete="username">
+    <input id="login-password" type="password" placeholder="パスワード（オーナーのみ）" autocomplete="current-password">
+    <div id="login-error" class="error"></div>
+    <button id="login-btn" class="btn-dark">ログイン</button>
+    <button id="guest-btn" class="btn-purple">ゲストログイン</button>
+  </div>
+</div>
+
+<div id="app-view" class="hidden">
+  <header class="topbar">
+    <nav class="tabs">
+      <button class="tab" data-tab="list">一覧</button>
+      <button class="tab" data-tab="input">入力</button>
+      <button class="tab hidden" data-tab="perms" id="tab-perms">権限管理</button>
+      <a class="tab link" href="https://www.sanguo-zhi.com/wiki/general/" target="_blank" rel="noopener noreferrer">攻略サイト</a>
+    </nav>
+    <div class="userbox">
+      <span id="who"></span>
+      <button id="logout-btn" class="btn-small">ログアウト</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="pane-list">
+      <div id="chips" class="chips"></div>
+      <div id="list-cards"></div>
+    </section>
+
+    <section id="pane-input" class="hidden">
+      <div class="search-row">
+        <input id="search" type="text" placeholder="対戦相手名で検索">
+        <button id="search-clear" class="btn-small">×</button>
+        <span id="search-count"></span>
+      </div>
+      <div id="filters" class="chips"></div>
+      <div id="form-area"></div>
+      <div id="input-cards"></div>
+    </section>
+
+    <section id="pane-perms" class="hidden">
+      <h2>入力権限の管理</h2>
+      <div class="search-row">
+        <input id="perm-username" type="text" placeholder="権限を与えるユーザー名">
+        <button id="perm-grant" class="btn-dark">権限を与える</button>
+      </div>
+      <div id="perm-list"></div>
+    </section>
+  </main>
+  <button id="back-btn" class="back-btn">←</button>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
