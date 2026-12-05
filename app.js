@@ -55,7 +55,7 @@ function cardHtml(f) {
   return `<div class="card"><h3>${heading(f)}</h3>
     <div class="date">${dateLabel(f.recordedDate)}</div>
     <div class="slots">${slots}</div>
-    <div class="author">登録：${f.author ? f.author : 'オーナー'}</div>${actions}</div>`;
+    ${actions}</div>`;
 }
 
 function renderList() {
