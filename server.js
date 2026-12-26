@@ -41,7 +41,7 @@ let seeded = false;
 async function ensureSeed() {
   if (seeded) return; seeded = true;
   const rows = await dbListFormations();
-  if (rows.length === 0) {
+  if (false) {
     for (const f of SEED) await dbAddFormation(f);
   }
 }
